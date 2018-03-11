@@ -1,3 +1,3 @@
 Welcome to the trunkslegendary.github.io wiki!
 
-Orioginal
+Original
